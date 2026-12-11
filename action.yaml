@@ -21,7 +21,7 @@ runs:
   using: composite
   steps:
     - name: Set up PowerShell
-      uses: vhco-pro/setup-pwsh-action@3e3fd9ceab90348a476a85569c7e57473c61559a # v0.1.2
+      uses: vhco-pro/setup-pwsh-action@a2626f78d7ca205c5175c58503408c2fd41f3976 # v0.1.3
     - name: Package the script
       id: build
       shell: pwsh
