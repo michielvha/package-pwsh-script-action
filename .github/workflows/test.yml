@@ -41,7 +41,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Format, analyze and test the scripts
-        uses: vhco-pro/pwsh-ci-action@3c6b391a8e7e68b4730397cdf83325a7acf2ac15 # v0.1.6
+        uses: vhco-pro/pwsh-ci-action@fc528a743c7918fc4bd6e8c2d7fe02784884362b # v0.1.7
 
   end-to-end:
     runs-on: windows-latest
